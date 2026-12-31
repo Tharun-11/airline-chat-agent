@@ -1,0 +1,8 @@
+pandas
+chromadb
+sentence_transformers
+groq
+python-dotenv
+fastapi
+uvicorn[standard]
+pydantic
